@@ -1,0 +1,4 @@
+interface:
+  display_name: "Подбор замен на SE&DEK"
+  short_description: "Подбор аналогов Systeme Electric и Dekraft по спецификации"
+  default_prompt: "Подбери замены на Systeme Electric и Dekraft по приложенной спецификации и подготовь Excel."
